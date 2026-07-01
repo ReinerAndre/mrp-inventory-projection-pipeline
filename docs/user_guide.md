@@ -12,7 +12,7 @@ Esta view/script consolida todos os eventos futuros de entrada (Compras, OPs de 
 
 ## 🛠️ 2. Como Utilizar (Para Times de BI)
 
-O script foi otimizado para ser consumido diretamente por ferramentas de visualização (Power BI, Tableau, Metabase). 
+O script foi gerado para relatório, porem está otimizado e pode ser consumido diretamente por ferramentas de visualização (Power BI, Tableau, Metabase). 
 
 ### Dicas de Modelagem Direta:
 * **Filtros Obrigatórios (Performance):** É altamente recomendável aplicar filtros de Dimensão (`cd_grupo`, `cd_classe`) ou Janela de Tempo (`data_mov`) no momento da importação dos dados para evitar sobrecarga de processamento.
