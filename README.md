@@ -9,7 +9,7 @@ O time de MRP (Material Requirements Planning) enfrentava um ponto cego crítico
 * Padronizar as métricas de materiais, convertendo dinamicamente as unidades de estoque para KG e M² para viabilizar relatórios executivos.
 * Munir a equipe de MRP de dados confiáveis para a tomada de decisão ágil sobre abastecimento e cronograma fabril.
 
-## 📐 Arquitetura do Fluxo de Dados (Mermaid)
+## 📐 Arquitetura do Fluxo de Dados
 ```mermaid
 graph LR
     subgraph "Camada de Origem (ERP)"
