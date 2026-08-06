@@ -27,7 +27,7 @@ graph LR
         F --> G["View de Projeção MRP Consolidada"]
     end
 ```
-🛠️ A Solução Técnica
+## 🛠️ A Solução Técnica
 Para resolver a fragmentação dos dados mantendo alta performance, a solução utilizou modelagem analítica em SQL:
 
 Uso de CTEs (Common Table Expressions): Implementadas para modularizar e organizar o código. A primeira CTE isola os itens alvo reduzindo a carga, e a segunda atua como uma tabela de fatos temporal unindo (UNION ALL) todas as naturezas de entrada e saída.
@@ -36,7 +36,7 @@ Window Functions (SUM() OVER(...)): Técnica avançada para criar o Running Tota
 
 Funções de Conversão Escalar (UDF): Envelopamento no nível de extração para converter as quantidades brutas para unidades analíticas globais (M² e KG) dinamicamente.
 
-🚀 Impacto Esperado (ou Real)
+## 🚀 Impacto Esperado (ou Real)
 Redução de Rupturas Fabris: Antecipação de cenários de falta de material, garantindo a continuidade do sequenciamento de produção.
 
 Otimização de Capital de Giro: Prevenção contra compras excessivas geradas por "achismos" ou por falta de visibilidade do estoque futuro projetado.
